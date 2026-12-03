@@ -276,3 +276,46 @@ body{padding-bottom:58px}
 }
 /* 가로 밴드가 폭을 더 쓰도록 */
 .mega-items{gap:6px clamp(20px,4vw,64px)}
+
+/* ============================================================
+   시원시원하게 — 노반 참고
+   사진 수를 늘리지 않고 하나하나를 크게. 풀블리드를 두 군데 쓴다.
+   섹션 여백은 줄여 길이가 불어나지 않게 상쇄한다.
+   ============================================================ */
+.sec{padding:clamp(52px,7vw,104px) 0}
+.sec.tight{padding:clamp(40px,5vw,72px) 0}
+
+/* 화면 폭을 꽉 채우는 사진 */
+.fb{width:100vw;max-width:100vw;margin-inline:calc(50% - 50vw)}
+
+/* 도입 — 세로 사진을 더 크게 */
+.intro{grid-template-columns:4fr 8fr;gap:clamp(24px,5vw,72px)}
+.intro figure{aspect-ratio:3/4}
+
+/* 1층 — 4칸에서 2칸으로, 카드가 두 배 커진다 */
+.spaces{grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:clamp(14px,2vw,28px)}
+.sp figure{aspect-ratio:3/4;margin-bottom:14px}
+.sp .ko{font-size:clamp(16px,1.9vw,20px)}
+
+/* 2층 — 두 장을 화면 끝까지 */
+.pair{gap:2px}
+.pair figure{aspect-ratio:3/2}
+
+/* 야외 — 6칸을 3칸으로, 정사각에서 세로로 */
+.yard{grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:clamp(12px,1.6vw,20px)}
+.yd figure{aspect-ratio:4/5;margin-bottom:12px}
+.yd .ph-wait{aspect-ratio:4/5;margin-bottom:12px}
+.yd .en{font-size:clamp(17px,2.1vw,24px)}
+
+/* 파이어핏 — 2:1 풀블리드 */
+.wide figure{aspect-ratio:2/1}
+@media (max-width:640px){
+  .wide figure,.pair figure{aspect-ratio:4/3}
+  .intro figure{aspect-ratio:4/5}
+}
+
+/* 가족의 하루 — 세로 사진을 길게 */
+.day figure{aspect-ratio:2/3}
+
+/* 히어로 인셋도 키운다 */
+.hero-inset{width:clamp(120px,19vw,280px)}
